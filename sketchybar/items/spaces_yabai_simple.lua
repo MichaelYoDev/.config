@@ -7,6 +7,18 @@ local result = handle:read("*a")
 handle:close()
 local total_spaces = tonumber(result)
 
+-- first and last space on each display, so end padding is even per display
+local first_on_display, last_on_display = {}, {}
+local dhandle = io.popen("yabai -m query --displays | jq -r '.[].spaces | \"\\(.[0]) \\(.[-1])\"'")
+for line in dhandle:read("*a"):gmatch("[^\n]+") do
+	local first, last = line:match("(%d+)%s+(%d+)")
+	if first then
+		first_on_display[tonumber(first)] = true
+		last_on_display[tonumber(last)] = true
+	end
+end
+dhandle:close()
+
 -- add spaces as dots with padding based on space number
 for i = 1, total_spaces do
 	local space = sbar.add("space", "space." .. i, {
@@ -16,8 +28,8 @@ for i = 1, total_spaces do
 		background = {
 			corner_radius = 15,
 			height = 12,
-			padding_left = i == 1 and 7 or 2,
-			padding_right = i == total_spaces and 7 or 2,
+			padding_left = first_on_display[i] and 7 or 2,
+			padding_right = last_on_display[i] and 7 or 2,
 		},
 	})
 
