@@ -1,0 +1,318 @@
+# Raymarch configuration. Any key left out falls back to the default shown here.
+
+# Global shortcut that shows/hides the launcher.
+hotkey = "alt+space"
+
+# Start Raymarch when you log in. Applies to the installed app (make install), not make run.
+launch_at_login = true
+# Apply changes to this file as soon as it is saved, also while the launcher is open.
+live_reload = true
+
+[search]
+# Directories scanned for .app bundles. "~" expands to your home directory.
+paths = [
+  "/Applications",
+  "/System/Applications",
+  "/System/Applications/Utilities",
+  "~/Applications",
+]
+# How many directory levels below each path to descend.
+max_depth = 2
+# true = list every app as soon as the launcher opens; false = only after typing.
+expanded = true
+# Put frequently and recently launched apps and commands first.
+rank_by_usage = true
+# With text typed, list matching agents (rex, herdr) after apps, commands, settings and files;
+# false = before them. With nothing typed they stay at the top.
+agents_last = true
+
+# Colors are #RRGGBB or #RRGGBBAA.
+[appearance]
+# Size and place match Raycast's default window: 750x474, centered,
+# its top edge top_offset points below the top of the screen.
+width = 750
+height = 474
+top_offset = 137
+row_height = 34
+padding = 8
+font = "Departure Mono"
+font_size = 16
+# Rosé Pine (main)
+background = "#191724"
+foreground = "#e0def4"
+dimmed = "#908caa"
+accent = "#eb6f92"   # UI accents: running apps' kind, highlighted messages
+symbols = ""         # command symbols; empty = accent
+working = "#f6c177"  # title and spinner of a coding agent that is working (rex, herdr)
+self_modify = "#c4a7e7" # the same for an agent raymarch:self_modify started
+finished_agent = "#9ccfd8" # a finished self_modify or home_agent agent, at the top until you open it
+selection = "#26233a"
+border = "#524f67"
+border_width = 1
+corner_radius = 12
+glass = false        # liquid glass behind the window, tinted with background (blur before macOS 26)
+show_icons = true
+footer = true        # bar along the bottom: messages and the actions shortcut
+terminal_fit = true  # agent terminal previews scale text to fill their width, up to font_size; false = fixed small text
+actions_menu = "right" # corner the actions and hotkey popups open in: left or right
+placeholder = "search apps"
+
+# Keys inside the launcher. Each action takes a list of combos.
+[keybinds]
+next = ["down", "ctrl+n", "tab"]
+previous = ["up", "ctrl+p", "shift+tab"]
+launch = ["return"]
+close = ["escape"]
+actions = ["cmd+k"]      # menu of actions for the selected item
+set_hotkey = ["cmd+b"]   # record a global hotkey for the selected item, skipping the menu
+quit = ["cmd+q"]         # quit the selected app if it is running
+force_quit = ["cmd+f"]   # force quit the selected app if it is running
+restart = ["cmd+r"]      # quit the selected app and reopen it
+zoom_in = ["cmd+=", "cmd+shift+="]  # bigger text and rows; fewer rows fit
+zoom_out = ["cmd+-"]                # smaller text and rows; more rows fit
+zoom_reset = ["cmd+0"]              # back to the sizes under [appearance]
+scroll_up = ["ctrl+u"]              # up a third of the rows on screen; in an agent's terminal, back half of it
+scroll_down = ["ctrl+d"]            # down a third of the rows on screen; in an agent's terminal, forward half of it
+toggle_agents = ["ctrl+a"]          # show or hide coding agents (rex, herdr) in the root search
+open_in_app = ["cmd+return"]        # show the selected agent in rex or herdr
+close_agent = ["cmd+w"]             # on an agent or in its terminal preview, close its pane in rex
+
+# Global hotkeys for apps (by name) and commands (by id). Set them from the launcher with
+# Actions > Set Hotkey or set_hotkey; Raymarch writes them here.
+[hotkeys.apps]
+
+[hotkeys.commands]
+"clipboard:history" = "alt+v"   # an empty string turns a default hotkey off
+"transcribe:record" = "f5"      # hold to record
+"transcribe:paste_last" = "cmd+alt+v"
+
+# Commands (by id) whose keys work only while the launcher is open, so other apps keep them,
+# e.g. "raymarch:self_modify" = "cmd+s".
+[hotkeys.launcher]
+
+# Color picker: "Pick Color" shows a magnifier; clicking copies the color under it.
+# Picked colors are kept in "Color History", in $XDG_DATA_HOME/raymarch/colors.json.
+[color_picker]
+hotkey = ""          # e.g. "alt+c"; empty = only from the launcher
+format = "hex"       # hex (#A7C080), rgb (rgb(167, 192, 128)) or hsl (hsl(83, 34%, 63%))
+max_items = 50
+placeholder = "search colors"
+
+# The app icon shown in Finder, Spotlight and the launcher: a simple geometric figure.
+# It is drawn into the bundle when the app is built, so run make install after changing it.
+# Preview it with: raymarch --icon icon.png (or --icon-sheet sheet.png for every style).
+[icon]
+style = "march"      # march, orbit, rings, prism, grid, chevron or sphere
+shape = "squircle"   # squircle, circle or square
+background = ""      # empty = appearance.background
+foreground = ""      # empty = appearance.foreground
+accent = ""          # empty = appearance.accent
+
+# Built-in commands are listed in the launcher next to apps. Give each a symbol:
+# an SF Symbol name (e.g. "arrow.clockwise"), "raymarch" for Raymarch's logo ([icon]),
+# or any short text such as an emoji.
+# Symbols are drawn in appearance.symbols. Commands without a symbol show "?".
+# Browse names in the SF Symbols app.
+[commands.symbols]
+pick_color = "eyedropper"
+color_history = "paintpalette"
+# Extension commands, and the macos: ones, are named "<name>:<command>", quoted as keys.
+"macos:sleep" = "moon"
+"macos:restart" = "restart"
+"macos:shut_down" = "power"
+"raymarch:restart" = "arrow.clockwise"
+"clipboard:history" = "clipboard"
+"dictionary:search" = "book"
+"raymarch:settings" = "gearshape"
+"raymarch:keybinds" = "keyboard"
+"raymarch:self_modify" = "raymarch"
+"raymarch:close_self_modify" = "xmark.circle"
+"raymarch:home_agent" = "house"
+"rex:agents" = "sparkles"
+"herdr:agents" = "sparkles"
+"brew:install" = "shippingbox"
+"brew:uninstall" = "trash"
+"brew:upgrade" = "arrow.triangle.2.circlepath"
+"system_settings:search" = "gearshape.2"
+"screenshot:screen" = "display"
+"screenshot:area" = "rectangle.dashed"
+"screenshot:ocr" = "text.viewfinder"
+"keepassxc:search" = "key"
+"spotify:play_pause" = "playpause"
+"transcribe:record" = "mic"
+"transcribe:record_send" = "return"
+"transcribe:history" = "text.quote"
+"transcribe:paste_last" = "doc.on.clipboard"
+"taildrop:send" = "paperplane"
+"taildrop:receive" = "tray.and.arrow.down"
+"taildrop:clipboard" = "doc.on.clipboard"
+"airdrop:clipboard" = "doc.on.clipboard"
+"airdrop:send" = "airplayaudio"
+"airdrop:receive" = "tray.and.arrow.down"
+
+# Extensions: optional features, each under [extensions.<name>] and off unless enabled = true.
+# Their commands are listed with the others as "<extension>:<command>", e.g. "keepassxc:search",
+# and take hotkeys under [hotkeys.commands] like any other: "keepassxc:search" = "cmd+shift+k".
+# Raymarch itself: raymarch:restart quits Raymarch and opens it again, and raymarch:settings
+# and raymarch:keybinds search the settings and the shortcuts: Enter flips a true/false one or types a
+# new value, written into this file.
+[extensions.raymarch]
+enabled = true
+settings = true                      # list raymarch:settings
+keybinds = true                      # list raymarch:keybinds
+# raymarch:self_modify: type a change and an OpenCode agent makes it in Raymarch's source, in a
+# new Rex session; Rex starts a headless server if none is running. Agents need the rex extension
+# to show in the launcher. raymarch:close_self_modify ends the Rex sessions of all those agents.
+self_modify_dir = "~/Desktop/code/raymarch" # Raymarch's source checkout
+self_modify_rex = ""                 # the rex command; empty = find it on the PATH or inside Rex.app
+self_modify_command = "/Users/michaeloliveira/.config/raymarch/opencode-agent"
+self_modify_model = "openai/gpt-6.2-sol"
+self_modify_effort = "medium"        # OpenCode model variant; empty = the model's default
+self_modify_permission_mode = ""     # use OpenCode's configured permissions
+self_modify_notify = true            # a notification when the agent finishes (needs the rex extension); it then leads the root search until you open it
+self_modify_notify_opens_agent = true # clicking the notification shows the agent's pane in Rex; false = opens the launcher
+self_modify_context = "You are changing Raymarch, a keyboard launcher for macOS written in Swift with AppKit, from inside Raymarch itself: the user typed the request into Raymarch's raymarch:self_modify command and is not watching this terminal, so don't ask questions; decide, make the change and finish. Sources/Raymarch holds the app and Sources/RaymarchCore the parts with tests. Every setting, with its documented default, is in Config.defaultTOML in Sources/RaymarchCore/Config.swift. Meet a request with a change to the user's config file when a setting already covers it, and with a code change otherwise, adding a setting for new behavior. Follow AGENTS.md and the user's CLAUDE.md. After a code change run make test, then INSTALL_DIR=/Applications make install, which rebuilds and restarts the installed copy. Commit in every git repository you change."
+# raymarch:home_agent: type any task and the same agent (self_modify_command, _model, _effort,
+# _permission_mode, _rex) does it in a new Rex session in your home directory.
+home_agent_dir = ""                  # where the agent starts; empty = your home directory
+home_agent_context = "The user typed this task into Raymarch, a macOS launcher, and is not watching this terminal, so don't ask questions; decide, do the task and finish. Follow the user's CLAUDE.md."
+
+# Clipboard history: copied text is remembered; clipboard:history browses it.
+# Copies marked as concealed (e.g. by password managers) are never recorded.
+[extensions.clipboard]
+enabled = true
+max_items = 200
+# Keep history across restarts, in $XDG_DATA_HOME/raymarch/clipboard.json (~/.local/share by default).
+persist = true
+# Paste into the frontmost app after choosing an entry (needs Accessibility permission).
+# When false, or without permission, the entry is only copied.
+paste = true
+placeholder = "search clipboard"
+
+# Dictionary: dictionary:search looks up what you type, or the selected word, in the macOS dictionaries.
+# Names are as shown in Dictionary.app's settings; part of a name is enough.
+[extensions.dictionary]
+enabled = true
+definitions = ""     # empty = the system default dictionary
+thesaurus = ""       # empty = the first thesaurus found, e.g. "Oxford American Writer’s Thesaurus"
+placeholder = "define a word"
+
+# Files: names from the Spotlight index, listed after apps and commands as you type. Each word typed
+# matches the start of a word in the name, so "inv 24" finds "Invoice-2024.pdf".
+[extensions.files]
+enabled = true
+paths = ["~"]                        # folders searched, with everything under them
+exclude = ["Library", "node_modules"] # folders skipped wherever they are; hidden ones always are
+max_results = 8
+min_length = 2                       # characters typed before files are searched
+
+# Rex: rex:agents lists the coding agents running in Rex's terminals, blocked ones first, and keeps
+# the list current while open. Enter on an agent opens a prompt: type a message to send it, or with
+# nothing typed, Enter shows the agent in Rex. Agents that report their status to Rex
+# are always found; ones that don't are found by the program names under agents.
+[extensions.rex]
+enabled = true
+agents = ["claude", "codex", "gemini", "opencode", "aider", "amp", "cursor-agent", "goose", "crush"]
+cli = ""             # the rex command; empty = find it on the PATH or inside Rex.app
+refresh = 2          # seconds between updates while the list is open
+in_root = true       # agents are rows at the top of the root search (only working ones until you type), in place of rex:agents
+colors = true        # an agent's terminal shows in its own colors and styles; false = plain text
+
+# Herdr: herdr:agents lists the coding agents running in Herdr, the ones that need you first. Enter on
+# one opens a prompt: type a message to send it, or press Enter on nothing to show the agent in Herdr.
+[extensions.herdr]
+enabled = false
+cli = ""             # herdr-core; empty = hc or herdr-core in ~/.local/bin, /opt/homebrew/bin or /usr/local/bin
+app_cli = ""         # herdr-app, which focuses the agent in the window; empty = found the same way
+refresh = 2          # seconds between updates while the list is open
+in_root = true       # agents are rows at the top of the root search (only working ones until you type), in place of herdr:agents
+
+[extensions.calculator]
+# Typed arithmetic such as 2 * (3 + 4) ^ 2 shows its answer as the first row; Enter copies it.
+enabled = true
+
+# Plain-language answers as the first row; Enter copies the answer. Dates: "3 days from now", "next friday",
+# "in two weeks", "today + 1 month", "days until christmas", "weeks since jan 1 2026". Units: "5 km to mi",
+# "350f in c", "2 cups in ml", "1 gb to mb". Currencies: "$100 to eur", "20 euros in yen".
+[extensions.natural_calc]
+enabled = false
+currencies = true    # exchange rates from open.er-api.com (no account), fetched at most twice a day; false = no network
+
+# Homebrew: brew:install and brew:uninstall open the search on "brew install " / "brew uninstall ";
+# type a name and choose the entry to run it in place. brew:upgrade upgrades every outdated formula and cask.
+[extensions.brew]
+enabled = true
+
+# System Settings: system_settings:search searches the panes of System Settings and the options in
+# them, the same ones its own search finds, and opens the one you choose. With nothing typed it lists the panes.
+[extensions.system_settings]
+enabled = false
+in_search = true     # also show the best matches in the main search, after apps and commands
+max_results = 3      # how many the main search shows
+min_length = 2       # characters typed before the main search shows any
+
+# Screenshots to the clipboard: screenshot:screen (every display), screenshot:area (drag a region)
+# and screenshot:ocr (drag a region, copy its text). Needs Screen Recording permission.
+[extensions.screenshot]
+enabled = true
+
+# KeePassXC: keepassxc:search lists a KeePassXC database's entries; Enter pastes the password.
+# Needs keepassxc-cli (brew install --cask keepassxc). The master password is asked for once and
+# kept in the macOS keychain; a wrong one is forgotten and asked for again.
+[extensions.keepassxc]
+enabled = false
+database = ""        # e.g. "~/Passwords.kdbx"
+key_file = ""        # empty = none
+paste = true         # paste into the frontmost app; false only copies (pasting needs Accessibility)
+clear_after = 30     # seconds until the copied password is cleared from the clipboard; 0 = never
+placeholder = "search passwords"
+
+# Spotify: spotify:play_pause toggles playback. The first use asks for Automation permission.
+[extensions.spotify]
+enabled = false
+
+# Taildrop through the tailscale CLI: taildrop:send sends the files selected in Finder (or copied
+# files, or ones picked in an open panel) to a device you choose; taildrop:receive moves waiting
+# files into download_dir; taildrop:clipboard sends the clipboard (copied files, or text or an image
+# as a new file) without looking at Finder. Reading the Finder selection asks for Automation permission once.
+[extensions.taildrop]
+enabled = false
+cli = ""                      # empty = /opt/homebrew/bin/tailscale, /usr/local/bin or Tailscale.app
+download_dir = "~/Downloads"
+
+# AirDrop: airdrop:clipboard sends the clipboard (copied files as they are, a link as a link, text or
+# an image as a new file); airdrop:send sends the files selected in Finder, or copied files, or ones
+# picked in an open panel. Either opens the AirDrop window to choose who gets it. airdrop:receive
+# sets who can send to this Mac (Everyone, Contacts Only, No One), opens the AirDrop window, and lists
+# files received with AirDrop, newest first; Enter shows one in Finder.
+[extensions.airdrop]
+enabled = true
+
+# Speech to text with NVIDIA Parakeet on device, through raymarch-transcribe (a separate project;
+# make install there). transcribe:record records while its hotkey (F5) is held; letting go
+# transcribes, copies and pastes. From the launcher it starts, and its row at the top stops it.
+# transcribe:record_send does the same, then presses Return, so the text is sent at once.
+# While recording, pressing Hyper (⌃⌥⇧⌘) turns it into record_send; letting go of Hyper turns it back.
+# transcribe:history lists past transcriptions; Enter pastes one. transcribe:paste_last (⌥⌘V)
+# pastes the newest.
+[extensions.transcribe]
+enabled = false
+cli = ""             # raymarch-transcribe; empty = ~/.local/bin, /opt/homebrew/bin or /usr/local/bin
+paste = true         # paste into the frontmost app, then restore the clipboard; false only copies (pasting needs Accessibility)
+sounds = true        # a sound when recording starts, stops and fails
+sound_device = "AirPods"  # play the sounds on the first output whose name contains this; "default" or none connected = system output
+keep_open = true     # transcribe:record leaves the launcher open if it shows; false closes it
+caret_effect = true  # a turning hexagon, drawn by a shader over the screen, around the mouse pointer while recording and transcribing
+device = "builtin"   # the Mac's own microphone, so AirPods keep full quality; "default" = system input, or part of a device name
+warm_mic = true      # keep the microphone on between recordings: recording starts at once, with 0.3 s before the key; macOS shows the microphone in use
+placeholder = "search transcriptions"
+
+# Shortcuts that open apps outside Raymarch are shown next to the app as key caps, so you learn them.
+# They are reminders only: Raymarch never registers them.
+[apps]
+# yabai's keyboard shortcuts are defined in skhd.
+import = ["~/.config/skhd/skhdrc"]
+
+# Extra or overriding shortcuts by app name, as listed in the launcher. Separate keys with spaces.
+[apps.shortcuts]
+# Safari = "⌥ W"
