@@ -28,7 +28,7 @@ My personal macOS rice!
 
 | Component         | Tool |
 |-------------------|------|
-| Terminal          | [Ghostty](https://ghostty.org/) |
+| Terminal          | [Rex](https://www.superlogical.com/rex) |
 | Editor            | [neovim](https://neovim.io) (btw) |
 | Window Manager    | [yabai](https://github.com/koekeishiya/yabai) + [skhd](https://github.com/koekeishiya/skhd) |
 | Borders           | [JankyBorders](https://github.com/FelixKratz/JankyBorders) |
@@ -37,7 +37,7 @@ My personal macOS rice!
 | Media Player      | [mpv](https://mpv.io) |
 | PDF Viewer        | [Zathura](https://pwmt.org/projects/zathura/) |
 | RSS Viewer        | [Newsboat](https://newsboat.org/) |
-| Multiplexer       | [tmux](https://github.com/tmux/tmux) |
+| Multiplexer       | [Rex](https://www.superlogical.com/rex) |
 | System Info       | [NerdFetch](https://github.com/ThatOneCalculator/NerdFetch) |
 | Theme             | [Everforest](https://everforest.vercel.app/) |
 | Keyboard          | [Corne 4.1](https://github.com/foostan/crkbd) |
