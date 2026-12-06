@@ -1,7 +1,7 @@
 # Raymarch configuration. Any key left out falls back to the default shown here.
 
 # Global shortcut that shows/hides the launcher.
-hotkey = "alt+space"
+hotkey = "cmd+space"
 
 # Start Raymarch when you log in. Applies to the installed app (make install), not make run.
 launch_at_login = true
