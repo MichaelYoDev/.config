@@ -39,6 +39,7 @@ alias micro='f() {
 }; f' # type micro to make and open new microblog post
 alias deploy="~/.config/scripts/term/deploy.sh"
 alias exif="~/.config/scripts/term/add-film-metadata.sh"
+alias epub2kindle="~/.config/scripts/term/epub2kindle.sh"
 
 # Term scripts =================================================================
 export PATH=$PATH:/Users/michaeloliveira/.config/scripts/term
