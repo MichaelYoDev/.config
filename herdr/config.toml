@@ -8,7 +8,7 @@ dark_name = "rose-pine"
 light_name = "rose-pine-dawn"
 
 [ui]
-accent = "#9ccfd8"
+# accent = "#9ccfd8"
 prompt_new_tab_name = false
 show_agent_labels_on_pane_borders = true
 

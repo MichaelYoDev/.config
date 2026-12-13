@@ -24,3 +24,488 @@
 2026-08-15T20:11:09.940167Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=96569
 2026-08-15T20:11:09.940411Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
 2026-08-15T20:11:10.115385Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-15T21:30:05.195952Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=15244
+2026-08-15T21:30:05.196003Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-15T21:30:05.359418Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-15T21:32:28.082345Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=15671
+2026-08-15T21:32:28.082371Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-15T21:32:28.090290Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-15T21:51:51.712204Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=18543
+2026-08-15T21:51:51.712236Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-15T21:51:51.842353Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-15T23:04:03.668243Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=18543
+2026-08-15T23:04:03.669617Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=15244
+2026-08-15T23:04:09.895534Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=19395
+2026-08-15T23:04:09.895583Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-15T23:04:09.896865Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-15T23:04:17.362833Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=19439
+2026-08-15T23:04:17.362872Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-15T23:04:17.372010Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-15T23:10:54.625613Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=20576
+2026-08-15T23:10:54.625639Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-15T23:10:54.634079Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-15T23:14:28.818878Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=19395
+2026-08-15T23:14:31.283952Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=21203
+2026-08-15T23:14:31.284034Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-15T23:14:31.326643Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-15T23:32:28.067580Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=23657
+2026-08-15T23:32:28.067606Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-15T23:32:28.073113Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-18T13:52:57.980033Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=3315
+2026-08-18T13:52:57.980180Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-18T13:52:57.997925Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-18T13:53:02.652380Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=3746
+2026-08-18T13:53:02.652405Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-18T13:53:02.698022Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-18T13:53:11.433383Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=3999
+2026-08-18T13:53:11.433405Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-18T13:53:11.481580Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-18T14:43:04.529096Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=16456
+2026-08-18T14:43:04.529346Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-18T14:43:04.599278Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T03:13:32.105918Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=43717
+2026-08-19T03:13:32.106257Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T03:13:32.153947Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T03:14:31.857828Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=44072
+2026-08-19T03:14:31.858492Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T03:14:31.928010Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T03:14:32.249248Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=44140
+2026-08-19T03:14:32.249339Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T03:14:32.350077Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T03:14:32.673323Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=44203
+2026-08-19T03:14:32.673418Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T03:14:32.711869Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T03:14:35.146320Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=44293
+2026-08-19T03:14:35.146407Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T03:14:35.362132Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T03:15:53.291113Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=44725
+2026-08-19T03:15:53.291182Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T03:15:53.372457Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T03:16:35.185092Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=44955
+2026-08-19T03:16:35.185170Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T03:16:35.280138Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T03:16:51.645671Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=45107
+2026-08-19T03:16:51.645698Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T03:16:51.818832Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T03:18:20.384878Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=45439
+2026-08-19T03:18:20.384900Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T03:18:20.594588Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T03:18:21.302256Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=45526
+2026-08-19T03:18:21.302283Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T03:18:21.333898Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T03:18:31.153902Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=45649
+2026-08-19T03:18:31.153938Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T03:18:31.350680Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T03:19:36.883763Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=45883
+2026-08-19T03:19:36.883795Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T03:19:37.112380Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T03:19:56.910120Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=46034
+2026-08-19T03:19:56.910149Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T03:19:56.914059Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T16:07:54.268419Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=52082
+2026-08-19T16:07:54.268440Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T16:07:54.361084Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T16:08:17.488251Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=52227
+2026-08-19T16:08:17.488273Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T16:08:17.698728Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T17:17:15.157513Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=54132
+2026-08-19T17:17:15.157540Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T17:17:15.169337Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-19T17:17:15.994014Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=54217
+2026-08-19T17:17:15.994040Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-19T17:17:16.181059Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-20T20:51:35.961974Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=95195
+2026-08-20T20:51:35.962115Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-20T20:51:36.064982Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-21T16:55:11.555421Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=31443
+2026-08-21T16:55:11.555766Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-21T16:55:11.726748Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-21T21:51:23.723863Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=35652
+2026-08-21T21:51:23.723890Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-21T21:51:23.966662Z  INFO herdr::client: handshake succeeded version=19 encoding=SemanticFrame
+2026-08-22T21:07:10.496577Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=21203
+2026-08-22T21:07:34.673561Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=49322
+2026-08-22T21:07:34.673609Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-22T21:07:34.738893Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-08-22T21:26:11.299113Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=53826
+2026-08-22T21:26:11.299245Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-22T21:26:11.321513Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-08-22T21:26:58.964217Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=53826
+2026-08-22T21:51:33.655097Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=56103
+2026-08-22T21:51:33.655128Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-22T21:51:33.684866Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-08-22T21:52:36.254303Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=56411
+2026-08-22T21:52:36.254330Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-22T21:52:36.303340Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-08-25T04:21:04.559454Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=75295
+2026-08-25T04:21:04.559483Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-25T04:21:04.753928Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-08-25T04:21:11.340166Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=75420
+2026-08-25T04:21:11.340201Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-25T04:21:11.540857Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-08-25T04:21:30.549419Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=75533
+2026-08-25T04:21:30.549459Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-25T04:21:30.570799Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-08-30T03:15:59.784961Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=18464
+2026-08-30T03:15:59.785391Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-30T03:15:59.956389Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-08-30T03:23:16.476341Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=18769
+2026-08-30T03:23:16.476488Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-30T03:23:16.726631Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-08-31T02:35:52.752207Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=49322
+2026-08-31T02:42:39.969826Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1415
+2026-08-31T02:42:39.971157Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1409
+2026-08-31T02:42:39.971207Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-31T02:42:39.974175Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-08-31T02:42:39.985498Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-08-31T02:42:39.988703Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-08-31T02:50:45.057031Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=1415
+2026-09-03T02:40:58.461275Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=1409
+2026-09-03T02:42:08.974781Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=853
+2026-09-03T02:42:08.974894Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-03T02:42:09.042900Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-03T02:42:09.117692Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1121
+2026-09-03T02:42:09.117717Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-03T02:42:09.129090Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-03T15:10:10.791980Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=6815
+2026-09-03T15:10:10.792168Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-03T15:10:10.840427Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-03T17:12:09.873753Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=9434
+2026-09-03T17:12:09.874042Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-03T17:12:10.002724Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-03T17:17:53.343653Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=1121
+2026-09-06T04:07:32.848473Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=34568
+2026-09-06T04:07:32.848519Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-06T04:07:32.992150Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-06T04:08:35.602710Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=34772
+2026-09-06T04:08:35.603048Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-06T04:08:35.607527Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-06T04:08:46.313521Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=34931
+2026-09-06T04:08:46.313549Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-06T04:08:46.378294Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-06T04:08:59.760245Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=35122
+2026-09-06T04:08:59.760277Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-06T04:08:59.907052Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-06T06:58:55.548923Z  WARN herdr::sound: sound playback failed sound=Done err=player exited with exit status: 1: Error: AudioQueueStart failed (-66681)
+2026-09-06T06:59:00.074597Z  WARN herdr::sound: sound playback failed sound=Done err=player exited with exit status: 1: Error: AudioQueueStart failed (-66681)
+2026-09-06T06:59:14.337884Z  WARN herdr::sound: sound playback failed sound=Done err=player exited with exit status: 1: Error: AudioQueueStart failed (-66681)
+2026-09-06T07:00:26.439744Z  WARN herdr::sound: sound playback failed sound=Done err=player exited with exit status: 1: Error: AudioQueueStart failed (-66681)
+2026-09-06T07:00:35.585845Z  WARN herdr::sound: sound playback failed sound=Done err=player exited with exit status: 1: Error: AudioQueueStart failed (-66681)
+2026-09-06T23:18:59.302942Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=853
+2026-09-07T00:04:53.509573Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=65215
+2026-09-07T00:04:53.509857Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-07T00:04:53.597906Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-08T02:22:08.938208Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=80023
+2026-09-08T02:22:08.938380Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-08T02:22:09.145625Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-08T19:21:46.946696Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=84752
+2026-09-08T19:21:46.946733Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-08T19:21:47.195983Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-08T19:26:27.571123Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=85160
+2026-09-08T19:26:27.571160Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-08T19:26:27.698883Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-08T20:00:53.859900Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=86249
+2026-09-08T20:00:53.859930Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-08T20:00:54.003574Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-08T22:18:03.595922Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=80023
+2026-09-08T22:57:33.760650Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=91892
+2026-09-08T22:57:33.760702Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-08T22:57:33.889556Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-09T07:50:59.611827Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=97924
+2026-09-09T07:50:59.611860Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-09T07:50:59.771260Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-09T15:29:07.039259Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=5527
+2026-09-09T15:29:07.040007Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-09T15:29:07.166456Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-10T15:02:33.718888Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=64107
+2026-09-10T15:02:33.719131Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-10T15:02:33.769064Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-10T15:04:14.069280Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=64734
+2026-09-10T15:04:14.069410Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-10T15:04:14.305877Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-09-13T17:50:18.554359Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=91892
+2026-09-13T18:03:32.615168Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=62824
+2026-09-13T18:03:32.615247Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-13T18:03:32.741442Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-09-14T14:22:41.217355Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=82297
+2026-09-14T14:22:41.217471Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-15T17:17:16.803966Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=62824
+2026-09-15T17:18:13.385365Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1204
+2026-09-15T17:18:13.385743Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-15T17:18:35.978855Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=2283
+2026-09-15T17:18:35.978888Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-15T17:18:35.999928Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-09-15T17:59:29.311099Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=4578
+2026-09-15T17:59:29.311263Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-15T17:59:29.461697Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-09-15T18:02:58.051901Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=4578
+2026-09-15T18:26:59.743625Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=6395
+2026-09-15T18:26:59.743776Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-15T18:34:07.518673Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=7004
+2026-09-15T18:34:07.518860Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-15T18:52:50.191210Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=8807
+2026-09-15T18:52:50.191243Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-15T19:26:23.073688Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=10868
+2026-09-15T19:26:23.073715Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-17T02:37:53.663207Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=55527
+2026-09-17T02:37:53.663688Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-19T22:38:53.635157Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=92667
+2026-09-19T22:38:53.635763Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-20T02:28:55.825499Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=95591
+2026-09-20T02:28:55.826031Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-20T16:37:48.214386Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=4725
+2026-09-20T16:37:48.215105Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-20T17:01:50.451916Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=5324
+2026-09-20T17:01:50.452233Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-20T17:01:50.478451Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-09-20T17:01:52.509128Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=5382
+2026-09-20T17:01:52.509162Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-20T17:01:52.555875Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-09-20T17:02:00.729372Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-09-20T17:02:00.730221Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=5382
+2026-09-20T17:16:55.912254Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=7353
+2026-09-20T17:16:55.912358Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-20T17:16:55.945414Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-09-20T22:34:06.443990Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=7353
+2026-09-21T14:24:02.364870Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=25507
+2026-09-21T14:24:02.365445Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-21T19:45:03.980866Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=31694
+2026-09-21T19:45:03.980885Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-21T19:45:03.986407Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-09-21T19:45:10.304231Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=31694
+2026-09-23T15:46:44.508967Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=2283
+2026-09-23T15:46:47.536484Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=64420
+2026-09-23T15:46:47.537115Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-23T15:46:47.713946Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-09-25T20:24:54.764672Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=6318
+2026-09-25T20:24:54.765107Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-25T20:24:58.421767Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=5324
+2026-09-25T20:44:51.064976Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=6591
+2026-09-25T20:44:51.065013Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-26T16:19:27.455551Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=8909
+2026-09-26T16:19:27.455845Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-26T23:18:49.511508Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=14179
+2026-09-26T23:18:49.511543Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-28T14:40:48.250551Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=31380
+2026-09-28T14:40:48.252421Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-28T16:07:48.235964Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=32672
+2026-09-28T16:07:48.236127Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-28T16:09:16.968611Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=32872
+2026-09-28T16:09:16.968643Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-28T16:09:17.131375Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=32967
+2026-09-28T16:09:17.131415Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-28T16:10:23.129151Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=33107
+2026-09-28T16:10:23.129186Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-28T16:16:03.539657Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=33477
+2026-09-28T16:16:03.539682Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-28T16:16:17.615757Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=33630
+2026-09-28T16:16:17.615782Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-28T16:16:17.794962Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=33734
+2026-09-28T16:16:17.795002Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-28T16:18:22.040967Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=33884
+2026-09-28T16:18:22.041005Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-28T16:32:00.457105Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=35234
+2026-09-28T16:32:00.457148Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-28T16:32:00.623094Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=35349
+2026-09-28T16:32:00.623157Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-28T16:41:14.195593Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=36912
+2026-09-28T16:41:14.195630Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-28T16:45:46.232968Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=37805
+2026-09-28T16:45:46.232998Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-09-28T16:45:46.234277Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-09-29T07:29:39.292170Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=37805
+2026-09-30T22:48:02.691466Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=71459
+2026-09-30T22:48:02.691637Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-03T00:32:09.626420Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=79876
+2026-10-03T00:32:09.626448Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-03T00:42:09.342143Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=80051
+2026-10-03T00:42:09.342180Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-03T00:55:25.316137Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=81789
+2026-10-03T00:55:25.316179Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-03T18:58:48.599202Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=84576
+2026-10-03T18:58:48.599240Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-03T19:03:46.532825Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=85176
+2026-10-03T19:03:46.532875Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-05T06:00:38.584326Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=99138
+2026-10-05T06:00:38.584720Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-05T06:09:03.535760Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=99445
+2026-10-05T06:09:03.535791Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-05T06:14:42.018875Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=99670
+2026-10-05T06:14:42.018908Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-05T06:14:42.201791Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-10-05T16:24:03.087854Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-10-05T16:24:03.091152Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=99670
+2026-10-05T19:14:54.438023Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=5825
+2026-10-05T19:14:54.438064Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-06T02:54:28.206527Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=8412
+2026-10-06T02:54:28.206565Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-06T03:14:45.745850Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=11477
+2026-10-06T03:14:45.748191Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-06T03:47:42.210952Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=13103
+2026-10-06T03:47:42.210987Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-06T04:24:45.534469Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=18648
+2026-10-06T04:24:45.534809Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-06T04:24:45.568653Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-10-06T04:24:49.886519Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=64420
+2026-10-07T15:44:22.571153Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=44643
+2026-10-07T15:44:22.571454Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-08T01:39:47.692682Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=47452
+2026-10-08T01:39:47.694014Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-08T15:05:43.507823Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=52183
+2026-10-08T15:05:43.508601Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-08T15:09:31.231791Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=52713
+2026-10-08T15:09:31.231960Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-09T03:55:29.314345Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=61925
+2026-10-09T03:55:29.314677Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-09T03:55:57.155607Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=62103
+2026-10-09T03:55:57.155653Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-09T03:55:57.411277Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=62175
+2026-10-09T03:55:57.411325Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-09T14:16:16.510505Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=63629
+2026-10-09T14:16:16.510825Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-09T23:56:44.825017Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=67104
+2026-10-09T23:56:44.826058Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-10T02:16:56.934069Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=68838
+2026-10-10T02:16:56.934102Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-10T05:43:07.153758Z  WARN herdr::sound: sound playback failed sound=Request err=player exited with exit status: 1: Error: AudioQueueStart failed (-66681)
+2026-10-10T06:43:18.579353Z  WARN herdr::sound: sound playback failed sound=Done err=player exited with exit status: 1: Error: AudioQueueStart failed (-66681)
+2026-10-11T02:09:09.158769Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=17494
+2026-10-11T02:09:09.159033Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-11T02:09:09.230825Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-10-11T02:09:15.618998Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=17561
+2026-10-11T02:09:15.619031Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-11T02:09:15.742635Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-10-11T02:09:18.601983Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=17494
+2026-10-11T02:09:44.177740Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-10-11T02:09:44.178406Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=17561
+2026-10-13T02:06:23.896443Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=15817
+2026-10-13T02:06:23.896978Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-13T02:06:24.110294Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-10-13T02:06:32.162871Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=15817
+2026-10-28T17:29:11.670745Z  WARN herdr::client: failed to present retained pane surface patch error=Input/output error (os error 5)
+2026-10-28T17:29:11.686032Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=18648
+2026-10-28T17:29:12.280055Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=63190
+2026-10-28T17:29:12.280090Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-10-28T17:29:12.287150Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-11-07T19:27:14.791990Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-11-07T19:27:14.795253Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=63190
+2026-11-07T20:07:49.433150Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=38451
+2026-11-07T20:07:49.433577Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-07T20:07:49.665692Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-11-07T21:10:25.452005Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=43139
+2026-11-07T21:10:25.452105Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-07T21:10:25.696392Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-11-07T21:10:38.832121Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=38451
+2026-11-07T21:10:40.977087Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=43139
+2026-11-07T21:11:12.773933Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=44860
+2026-11-07T21:11:12.774026Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-07T21:11:12.945026Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-11-07T21:12:28.041012Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=45925
+2026-11-07T21:12:28.041168Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-07T21:12:28.142011Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-11-07T21:22:05.809013Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=53615
+2026-11-07T21:22:05.809126Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-07T21:22:06.013012Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-11-07T21:50:55.632148Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=72083
+2026-11-07T21:50:55.632249Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-07T21:50:55.655188Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-11-07T22:21:22.109637Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=44860
+2026-11-08T04:02:29.035747Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=53070
+2026-11-08T04:02:29.036015Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-08T04:02:29.257952Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-11-08T04:26:18.038763Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-11-08T04:26:18.040526Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=72083
+2026-11-08T17:52:54.641115Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=87331
+2026-11-08T17:52:54.641357Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-08T17:52:54.734127Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-11-10T04:59:51.524173Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-11-10T04:59:51.524173Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-11-10T04:59:51.528232Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=87331
+2026-11-10T04:59:51.528232Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=53615
+2026-11-10T04:59:51.582383Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=45925
+2026-11-14T19:30:05.853382Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-11-14T19:30:05.855924Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=53070
+2026-11-14T19:47:16.018290Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=3628
+2026-11-14T19:47:16.018497Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-14T19:47:16.270711Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-14T19:56:08.950187Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=800
+2026-11-14T19:56:08.950376Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-14T19:56:09.091995Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-14T20:51:45.093801Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=795
+2026-11-14T20:51:45.094807Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-14T20:51:45.142609Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-14T21:07:53.909864Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=16287
+2026-11-14T21:07:53.910015Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-14T21:07:54.020105Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-14T21:08:01.280018Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-11-14T21:08:01.280638Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=16287
+2026-11-16T08:01:16.448196Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1005
+2026-11-16T08:01:16.448365Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-16T08:01:16.450501Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=996
+2026-11-16T08:01:16.450554Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-16T08:01:16.690065Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-16T08:01:16.709482Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-16T08:03:12.789745Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=1005
+2026-11-17T18:45:35.772383Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=39649
+2026-11-17T18:45:35.772494Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-17T18:45:35.877902Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-24T18:13:45.786698Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=16847
+2026-11-24T18:13:45.787368Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-24T18:13:46.019723Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-24T18:13:52.416706Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-11-24T18:13:52.417301Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=16847
+2026-11-27T04:42:23.011074Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=19401
+2026-11-27T04:42:23.011419Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-27T04:42:23.201491Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-27T04:44:25.926391Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-11-27T04:44:25.928019Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=19401
+2026-11-27T04:44:31.198424Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=19755
+2026-11-27T04:44:31.198455Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-27T04:44:31.244284Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-27T04:44:38.986815Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=19755
+2026-11-27T04:50:00.785851Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=23554
+2026-11-27T04:50:00.786030Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-27T04:50:00.820485Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-27T04:50:58.236032Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=23554
+2026-11-27T04:53:09.629519Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=23848
+2026-11-27T04:53:09.629548Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-27T04:53:09.815758Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-27T04:53:28.974845Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=23907
+2026-11-27T04:53:28.974887Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-27T04:53:29.104568Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-27T04:53:38.111693Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=23965
+2026-11-27T04:53:38.111718Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-27T04:53:38.126350Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-27T04:54:18.192094Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-11-27T04:54:18.192728Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=23848
+2026-11-27T04:54:34.487211Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-11-27T04:54:34.488014Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=23907
+2026-11-27T04:54:39.643112Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=23965
+2026-11-28T01:43:44.234672Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=901
+2026-11-28T01:43:44.236305Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-28T01:43:44.503648Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-28T01:43:45.242542Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1617
+2026-11-28T01:43:45.242572Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-11-28T01:43:45.259386Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-28T01:47:19.323603Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-11-28T01:47:19.325394Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=1617
+2026-12-04T01:35:22.057193Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=92865
+2026-12-04T01:35:22.057471Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-12-04T01:35:22.204428Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T01:35:58.532538Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=92983
+2026-12-04T01:35:58.532567Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-12-04T01:35:58.776444Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T01:37:00.060727Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-12-04T01:37:00.062497Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=92983
+2026-12-04T04:23:15.483538Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=16368
+2026-12-04T04:23:15.483635Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-12-04T04:23:15.526250Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T04:24:20.709915Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=16368
+2026-12-04T04:44:44.079611Z  WARN herdr::client: failed to present retained pane surface patch error=Input/output error (os error 5)
+2026-12-04T04:44:44.080052Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=901
+2026-12-04T04:45:20.159310Z  WARN herdr::client: failed to present retained pane surface patch error=Input/output error (os error 5)
+2026-12-04T04:45:20.160118Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=92865
+2026-12-05T18:10:18.200579Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=29225
+2026-12-05T18:10:18.200763Z  INFO herdr::client: connecting to server path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-12-05T18:10:18.244704Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-05T18:11:00.235383Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=29225
