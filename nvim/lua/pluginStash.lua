@@ -10,7 +10,7 @@ function M.list()
     local lines = { 'Installed plugins:', '' }
     for _, p in ipairs(plugins) do
         local status = p.active and '[active]' or '[inactive]'
-        local update = p.rev_to and ' (update available)' or ''
+        local update = p.rev_to and p.rev_to ~= p.rev and ' (update available)' or ''
         table.insert(lines, ('  %s %s%s'):format(status, p.spec.name, update))
         table.insert(lines, ('    src: %s'):format(p.spec.src))
         table.insert(lines, ('    rev: %s'):format(p.rev or 'unknown'))
