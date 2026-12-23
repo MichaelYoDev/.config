@@ -1,0 +1,35 @@
+#!/bin/bash
+set -eu
+
+# Raymarch passes Claude-style arguments. Start OpenCode with the same task in Rex.
+model=
+effort=
+context=
+while (( $# > 1 )); do
+    case "$1" in
+        --model) model=$2 ;;
+        --effort) effort=$2 ;;
+        --append-system-prompt) context=$2 ;;
+        *) printf 'Unsupported Raymarch agent option: %s\n' "$1" >&2; exit 2 ;;
+    esac
+    shift 2
+done
+
+if (( $# != 1 )); then
+    printf 'Raymarch did not provide a task.\n' >&2
+    exit 2
+fi
+
+arguments=(mini)
+if [[ -n "$model" ]]; then
+    if [[ -n "$effort" && "$model" != *'#'* ]]; then
+        model="$model#$effort"
+    fi
+    arguments+=(--model "$model")
+fi
+
+prompt=$1
+if [[ -n "$context" ]]; then
+    printf -v prompt '%s\n\nTask:\n%s' "$context" "$prompt"
+fi
+exec /opt/homebrew/bin/opencode "${arguments[@]}" --prompt="$prompt"

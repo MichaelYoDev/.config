@@ -57,7 +57,6 @@ previous = ["up", "ctrl+p", "shift+tab"]
 launch = ["return"]
 close = ["escape"]
 actions = ["cmd+k"]      # menu of actions for the selected item
-set_hotkey = ["cmd+b"]   # record a global hotkey for the selected item, skipping the menu
 quit = ["cmd+q"]         # quit the selected app if it is running
 force_quit = ["cmd+f"]   # force quit the selected app if it is running
 restart = ["cmd+r"]      # quit the selected app and reopen it
@@ -78,6 +77,7 @@ close_agent = ["cmd+w"]             # on an agent or in its terminal preview, cl
 "clipboard:history" = "alt+v"   # an empty string turns a default hotkey off
 "transcribe:record" = "f5"      # hold to record
 "transcribe:paste_last" = "cmd+alt+v"
+"screenshot:area" = "shift+cmd+s"
 
 # Commands (by id) whose keys work only while the launcher is open, so other apps keep them,
 # e.g. "raymarch:self_modify" = "cmd+s".
@@ -229,7 +229,7 @@ enabled = true
 # System Settings: system_settings:search searches the panes of System Settings and the options in
 # them, the same ones its own search finds, and opens the one you choose. With nothing typed it lists the panes.
 [extensions.system_settings]
-enabled = false
+enabled = true
 in_search = true     # also show the best matches in the main search, after apps and commands
 max_results = 3      # how many the main search shows
 min_length = 2       # characters typed before the main search shows any
@@ -290,6 +290,21 @@ device = "builtin"   # the Mac's own microphone, so AirPods keep full quality; "
 warm_mic = true      # keep the microphone on between recordings: recording starts at once, with 0.3 s before the key; macOS shows the microphone in use
 placeholder = "search transcriptions"
 
+[extensions.pdf]
+enabled = true
+
+[extensions.menu_bar]
+enabled = true
+
+[extensions.downloads]
+enabled = true
+
+[extensions.wifi]
+enabled = true
+
+[extensions.semantic]
+enabled = true
+
 # Shortcuts that open apps outside Raymarch are shown next to the app as key caps, so you learn them.
 # They are reminders only: Raymarch never registers them.
 [apps]
@@ -299,3 +314,7 @@ import = ["~/.config/skhd/skhdrc"]
 # Extra or overriding shortcuts by app name, as listed in the launcher. Separate keys with spaces.
 [apps.shortcuts]
 # Safari = "⌥ W"
+
+[aliases.commands]
+"words:dictionary" = "dw"
+"clipboard:history" = "ch"
