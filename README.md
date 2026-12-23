@@ -30,8 +30,7 @@ My personal macOS rice!
 |-------------------|------|
 | Terminal          | [Rex](https://www.superlogical.com/rex) |
 | Editor            | [neovim](https://neovim.io) (btw) |
-| Window Manager    | [yabai](https://github.com/koekeishiya/yabai) + [skhd](https://github.com/koekeishiya/skhd) |
-| Borders           | [JankyBorders](https://github.com/FelixKratz/JankyBorders) |
+| Window Manager    | [Spaceman](https://anoma.ly/spaceman/) |
 | Bar               | [SketchyBar](https://github.com/FelixKratz/SketchyBar) |
 | Browser           | [Zen Browser](https://zen-browser.app/) |
 | Media Player      | [mpv](https://mpv.io) |
@@ -39,5 +38,5 @@ My personal macOS rice!
 | RSS Viewer        | [Newsboat](https://newsboat.org/) |
 | Multiplexer       | [Rex](https://www.superlogical.com/rex) |
 | System Info       | [NerdFetch](https://github.com/ThatOneCalculator/NerdFetch) |
-| Theme             | [Everforest](https://everforest.vercel.app/) |
+| Theme             | [Rosepine](https://rosepinetheme.com/) |
 | Keyboard          | [Corne 4.1](https://github.com/foostan/crkbd) |
