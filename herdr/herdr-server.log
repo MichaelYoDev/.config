@@ -10448,3 +10448,50 @@
 2026-12-05T18:11:13.778840Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 1, signal: None }"
 2026-12-05T18:11:13.802435Z  INFO herdr::pane: pane session terminated pane=1 pid=29227 signal=Hangup
 2026-12-05T18:11:13.803427Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=29226
+2026-12-29T04:23:27.258540Z  INFO herdr::server::headless::bootstrap: server using persistent user service context
+2026-12-29T04:23:27.260187Z  INFO herdr::api::server: api server listening path=/Users/michaeloliveira/.config/herdr/herdr.sock
+2026-12-29T04:23:27.266481Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-12-29T04:23:27.272057Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=77949
+2026-12-29T04:23:27.272888Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-12-29T04:23:27.275337Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=77950
+2026-12-29T04:23:27.275522Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-12-29T04:23:27.277443Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=77951
+2026-12-29T04:23:27.277611Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-12-29T04:23:27.279513Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=77953
+2026-12-29T04:23:27.279742Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=5 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-12-29T04:23:27.282210Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=5 pid=77956
+2026-12-29T04:23:27.282649Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=6 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-12-29T04:23:27.285384Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=6 pid=77960
+2026-12-29T04:23:27.285696Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=7 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-12-29T04:23:27.288848Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=7 pid=77968
+2026-12-29T04:23:27.289119Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=8 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-12-29T04:23:27.293554Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=8 pid=77975
+2026-12-29T04:23:27.293717Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=5
+2026-12-29T04:23:27.294247Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-12-29T04:23:27.346398Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-12-29T04:23:27.348855Z  INFO herdr::server::headless::bootstrap: restored session already has workspaces; ignoring startup cwd cwd=/Users/michaeloliveira/Desktop/notes
+2026-12-29T04:23:27.350472Z  INFO herdr::server::headless: client protocol socket listening path=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-12-29T04:23:27.350587Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/Users/michaeloliveira/.config/herdr/herdr.sock client_socket=/Users/michaeloliveira/.config/herdr/herdr-client.sock
+2026-12-29T04:23:27.352251Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=77948
+2026-12-29T04:23:27.359020Z  INFO herdr::server::headless: client connected client_id=2 cols=141 rows=73 cell_width_px=9 cell_height_px=18 surface_active=true render_encoding=SemanticFrame
+2026-12-29T04:23:54.469344Z  INFO herdr::server::headless::lifecycle: server shutdown initiated reason=server.stop request from pid 78673 (herdr), parent pid 77950 (zsh)
+2026-12-29T04:23:54.522117Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-12-29T04:23:54.586871Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/michaeloliveira/.config/herdr/session.json workspaces=5
+2026-12-29T04:23:54.586894Z  INFO herdr::server::headless: headless server exiting
+2026-12-29T04:23:54.587689Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=6 status="ExitStatus { code: 1, signal: None }"
+2026-12-29T04:23:54.611200Z  INFO herdr::pane: pane session terminated pane=6 pid=77960 signal=Hangup
+2026-12-29T04:23:54.612193Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 1, signal: None }"
+2026-12-29T04:23:54.636666Z  INFO herdr::pane: pane session terminated pane=1 pid=77949 signal=Hangup
+2026-12-29T04:23:54.637441Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=8 status="ExitStatus { code: 1, signal: None }"
+2026-12-29T04:23:54.657189Z  INFO herdr::pane: pane session terminated pane=8 pid=77975 signal=Hangup
+2026-12-29T04:23:54.658326Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 1, signal: None }"
+2026-12-29T04:23:54.682391Z  INFO herdr::pane: pane session terminated pane=3 pid=77951 signal=Hangup
+2026-12-29T04:23:54.683614Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=7 status="ExitStatus { code: 1, signal: None }"
+2026-12-29T04:23:54.706419Z  INFO herdr::pane: pane session terminated pane=7 pid=77968 signal=Hangup
+2026-12-29T04:23:54.707560Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 1, signal: None }"
+2026-12-29T04:23:54.731882Z  INFO herdr::pane: pane session terminated pane=2 pid=77950 signal=Hangup
+2026-12-29T04:23:54.733241Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=5 status="ExitStatus { code: 1, signal: None }"
+2026-12-29T04:23:54.757289Z  INFO herdr::pane: pane session terminated pane=5 pid=77956 signal=Hangup
+2026-12-29T04:23:54.758636Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=4 status="ExitStatus { code: 1, signal: None }"
+2026-12-29T04:23:54.782625Z  INFO herdr::pane: pane session terminated pane=4 pid=77953 signal=Hangup
+2026-12-29T04:23:54.783597Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=77948

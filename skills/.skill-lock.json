@@ -106,6 +106,24 @@
       "skillFolderHash": "9437b18aef01b61d24b57d0fd3de24386398b643",
       "installedAt": "2026-08-21T01:08:45.119Z",
       "updatedAt": "2026-11-10T21:55:28.345Z"
+    },
+    "caveman-commit": {
+      "source": "juliusbrussee/caveman",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/juliusbrussee/caveman.git",
+      "skillPath": "skills/caveman-commit/SKILL.md",
+      "skillFolderHash": "7b600195c1d3cdd277dc608c56384c86afb7ec11",
+      "installedAt": "2026-09-28T23:32:40.033Z",
+      "updatedAt": "2026-09-28T23:32:40.033Z"
+    },
+    "impeccable": {
+      "source": "pbakaus/impeccable",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/pbakaus/impeccable.git",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "skillFolderHash": "e92e2e77c815097cd5fa05c8eaee2a5399d92757",
+      "installedAt": "2026-11-10T21:47:18.771Z",
+      "updatedAt": "2026-11-10T21:47:18.771Z"
     }
   },
   "dismissed": {
@@ -113,18 +131,18 @@
   },
   "lastSelectedAgents": [
     "amp",
-    "antigravity",
-    "antigravity-cli",
     "cline",
     "codex",
     "cursor",
-    "deepagents",
+    "droid",
+    "fx",
     "gemini-cli",
     "github-copilot",
+    "kilo",
     "kimi-code-cli",
     "opencode",
+    "pi",
     "warp",
-    "zed",
-    "pi"
+    "zed"
   ]
 }

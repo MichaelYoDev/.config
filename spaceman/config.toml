@@ -5,17 +5,26 @@ version = 1
 mouse_follows_focus = "window"
 single_window_max_width = 1920
 single_window_max_height = 1200
+layout = "columns"
+trackpad_swipe = false
 
 [settings.gaps]
-inner = 4
-top = 4
-bottom = 4
-left = 4
-right = 4
+inner = 6
+top = 5
+bottom = 5
+left = 5
+right = 5
 
 [shortcuts.bindings]
 "alt+shift+r" = "retile"
 "alt+shift+e" = "balance"
+"alt+right" = "switch next"
+"alt+left" = "switch prev"
 
 [labs]
 activity = true
+focus_follows_mouse = true
+
+[[rules]]
+bundle_id = "com.apple.finder"
+action = "float"

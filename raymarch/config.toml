@@ -78,6 +78,11 @@ close_agent = ["cmd+w"]             # on an agent or in its terminal preview, cl
 "transcribe:record" = "f5"      # hold to record
 "transcribe:paste_last" = "cmd+alt+v"
 "screenshot:area" = "shift+cmd+s"
+"script:open_term" = "alt+return"
+# "script:emoji" = "alt+e"
+"script:notes" = "alt+n"
+"symbols:emoji" = "alt+e"
+"macos:sleep" = "alt+s"
 
 # Commands (by id) whose keys work only while the launcher is open, so other apps keep them,
 # e.g. "raymarch:self_modify" = "cmd+s".
@@ -143,10 +148,10 @@ color_history = "paintpalette"
 enabled = true
 settings = true                      # list raymarch:settings
 keybinds = true                      # list raymarch:keybinds
-# raymarch:self_modify: type a change and an OpenCode agent makes it in Raymarch's source, in a
+# ai:self_modify: type a change and an OpenCode agent makes it in Raymarch's source, in a
 # new Rex session; Rex starts a headless server if none is running. Agents need the rex extension
-# to show in the launcher. raymarch:close_self_modify ends the Rex sessions of all those agents.
-self_modify_dir = "~/Desktop/code/raymarch" # Raymarch's source checkout
+# to show in the launcher. ai:close_self_modify ends the Rex sessions of all those agents.
+self_modify_dir = "~/Developer/raymarch" # Raymarch's source checkout
 self_modify_rex = ""                 # the rex command; empty = find it on the PATH or inside Rex.app
 self_modify_command = "/Users/michaeloliveira/.config/raymarch/opencode-agent"
 self_modify_model = "openai/gpt-6.2-sol"
@@ -154,7 +159,7 @@ self_modify_effort = "medium"        # OpenCode model variant; empty = the model
 self_modify_permission_mode = ""     # use OpenCode's configured permissions
 self_modify_notify = true            # a notification when the agent finishes (needs the rex extension); it then leads the root search until you open it
 self_modify_notify_opens_agent = true # clicking the notification shows the agent's pane in Rex; false = opens the launcher
-self_modify_context = "You are changing Raymarch, a keyboard launcher for macOS written in Swift with AppKit, from inside Raymarch itself: the user typed the request into Raymarch's raymarch:self_modify command and is not watching this terminal, so don't ask questions; decide, make the change and finish. Sources/Raymarch holds the app and Sources/RaymarchCore the parts with tests. Every setting, with its documented default, is in Config.defaultTOML in Sources/RaymarchCore/Config.swift. Meet a request with a change to the user's config file when a setting already covers it, and with a code change otherwise, adding a setting for new behavior. Follow AGENTS.md and the user's CLAUDE.md. After a code change run make test, then INSTALL_DIR=/Applications make install, which rebuilds and restarts the installed copy. Commit in every git repository you change."
+self_modify_context = "The user sent this request through Raymarch's ai:self_modify command. When an existing setting covers the request, edit the user's config and validate it with the installed Raymarch binary's --check. Settings are documented in Sources/RaymarchCore/Config+DefaultTOML.swift. Follow AGENTS.md and the user's CLAUDE.md. For source changes, use a feature branch and linked worktree, initialize Vendor/Lua, run make USE_BLOOD=0 test, commit, and build with SIGN_IDENTITY=- make USE_BLOOD=0 app. Leave the build in the worktree and report its path. This public checkout cannot build Hemogram, so leave the Homebrew app in /Applications in place unless the user explicitly asks to install the local build."
 # raymarch:home_agent: type any task and the same agent (self_modify_command, _model, _effort,
 # _permission_mode, _rex) does it in a new Rex session in your home directory.
 home_agent_dir = ""                  # where the agent starts; empty = your home directory
@@ -259,7 +264,7 @@ enabled = false
 # files into download_dir; taildrop:clipboard sends the clipboard (copied files, or text or an image
 # as a new file) without looking at Finder. Reading the Finder selection asks for Automation permission once.
 [extensions.taildrop]
-enabled = false
+enabled = true
 cli = ""                      # empty = /opt/homebrew/bin/tailscale, /usr/local/bin or Tailscale.app
 download_dir = "~/Downloads"
 
@@ -318,3 +323,29 @@ import = ["~/.config/skhd/skhdrc"]
 [aliases.commands]
 "words:dictionary" = "dw"
 "clipboard:history" = "ch"
+
+[scripts.open_term]
+name = "Open Rex"
+run = 'exec "$HOME/.config/scripts/term/open-term.sh"'
+
+[scripts.emoji]
+name = "Emoji Picker"
+run = 'export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"; exec "$HOME/.config/scripts/choose/emoji.sh"'
+timeout = 300
+
+[scripts.notes]
+name = "Notes Picker"
+run = 'exec "$HOME/.config/scripts/choose/notes.sh"'
+timeout = 300
+
+[extensions.hemogram]
+enabled = true
+
+[extensions.cursor]
+enabled = true
+
+[extensions.ai]
+enabled = false
+
+[extensions.staging]
+enabled = false
