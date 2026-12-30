@@ -18,22 +18,40 @@ vim.o.wrap = false
 
 vim.o.clipboard = 'unnamedplus'
 vim.o.swapfile = false
-vim.o.undodir = os.getenv('HOME') .. '/.vim/undodir//'
 vim.o.undofile = true
 
 vim.o.ignorecase = true
 vim.o.smartcase = true
 
-vim.o.completeopt = { 'fuzzy', 'menu', 'menuone', 'noinsert', 'popup' }
+vim.o.completeopt = { 'fuzzy', 'menu', 'menuone', 'noselect', 'popup' }
 
 vim.o.showtabline = 2
 vim.o.statusline = [[%!v:lua.require('stuff').MyStatusLine()]]
 vim.o.tabline = [[%!v:lua.require('stuff').BufferTabline()]]
 
+vim.o.confirm = true
+vim.o.splitright = true
+vim.o.splitbelow = true
+vim.o.inccommand = "split"
+vim.o.linebreak = true
+vim.o.breakindent = true
+
 -- LSP =========================================================================
-vim.lsp.enable({ 'bashls', 'blood', 'cssls', 'gopls', 'harper_ls', 'html', 'jdtls', 'lua_ls', 'pylsp', 'rust_analyzer',
+vim.lsp.enable({
+    'bashls',
+    'blood',
+    'cssls',
+    'gopls',
+    'harper_ls',
+    'html',
+    'jdtls',
+    'lua_ls',
+    'pylsp',
+    'rust_analyzer',
     'tinymist',
-    'tombi', 'ts_ls' })
+    'tombi',
+    'ts_ls'
+})
 
 vim.api.nvim_create_autocmd('LspAttach', {
     group = vim.api.nvim_create_augroup('myLSP', {}),
@@ -57,9 +75,18 @@ vim.api.nvim_create_autocmd("TextYankPost", {
 })
 
 vim.api.nvim_create_autocmd("BufWritePre", {
-    group = vim.api.nvim_create_augroup("TrimWhitespace", {}),
-    pattern = "*",
-    command = [[%s/\s\+$//e]],
+    group = vim.api.nvim_create_augroup("TrimWhitespace", {
+        clear = true,
+    }),
+    callback = function()
+        if vim.bo.buftype ~= "" then return end
+        if vim.bo.filetype == "markdown" then return end
+        if not vim.bo.modifiable then return end
+
+        local view = vim.fn.winsaveview()
+        vim.cmd([[keeppatterns %s/\s\+$//e]])
+        vim.fn.winrestview(view)
+    end,
 })
 
 vim.api.nvim_create_autocmd("BufReadPost", {
@@ -74,6 +101,11 @@ vim.api.nvim_create_autocmd("BufReadPost", {
         end
     end,
 })
+
+-- COMMANDS ====================================================================
+vim.api.nvim_create_user_command("Markdown2PDF", function()
+    require("stuff").markdown2pdf()
+end, {})
 
 -- PLUGINS =====================================================================
 vim.pack.add({

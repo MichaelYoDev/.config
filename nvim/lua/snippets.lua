@@ -1,15 +1,24 @@
 local M = {}
 
 local global_snippets = {
-    { trigger = "date",    body = os.date("%Y-%m-%d") },
+    {
+        trigger = "date",
+        body = function()
+            return os.date("%Y-%m-%d")
+        end,
+    },
     { trigger = "gh",      body = "github.com/MichaelYoDev" },
     { trigger = "shebang", body = "#!/usr/bin/env bash" },
-    { trigger = "time",    body = os.date("%H:%M") },
+    {
+        trigger = "time",
+        body = function()
+            return os.date("%H:%M")
+        end,
+    },
     {
         trigger = "sep",
         body = function()
-            local col = vim.fn.virtcol(".")
-            return string.rep("=", 80 - col + 1)
+            return string.rep("=", math.max(0, 81 - vim.fn.virtcol(".")))
         end,
     },
 }

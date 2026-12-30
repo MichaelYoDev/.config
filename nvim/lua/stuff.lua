@@ -1,51 +1,70 @@
 local M = {}
 
 function M.markdown2pdf(input)
-    if not input or input == "" then
-        print("Usage: markdown2pdf(<file.md>)")
+    input = vim.fn.fnamemodify(
+        input or vim.api.nvim_buf_get_name(0), ":p"
+    )
+
+    if vim.fn.filereadable(input) ~= 1 then
+        vim.notify("Invalid input file", vim.log.levels.ERROR)
         return
     end
 
-    local f = io.open(input, "r")
-    if not f then
-        print("File not found: " .. input)
-        return
-    end
-    f:close()
-
-    local filename = input:match("([^/]+)%.md$")
-    if not filename then
-        print("Invalid input file (must end in .md)")
+    if vim.fn.executable("pandoc") ~= 1 then
+        vim.notify("Pandoc not installed", vim.log.levels.ERROR)
         return
     end
 
-    local home = os.getenv("HOME") or "~"
-    local output = home .. "/Downloads/" .. filename .. ".pdf"
+    local output = vim.fs.joinpath(
+        vim.fn.expand("~/Downloads"),
+        vim.fn.fnamemodify(input, ":t:r") .. ".pdf"
+    )
 
-    local cmd = string.format('pandoc "%s" -o "%s" -V geometry:margin=1in', input, output)
-    local ok = os.execute(cmd)
-
-    if ok == 0 then
-        print("PDF saved to " .. output)
-    else
-        print("Conversion failed")
-    end
+    vim.system({
+        "pandoc",
+        input,
+        "-o", output,
+        "-V", "geometry:margin=1in",
+    }, { text = true }, vim.schedule_wrap(function(result)
+        if result.code == 0 then
+            vim.notify("PDF saved to " .. output)
+        else
+            vim.notify(
+                result.stderr or "Conversion failed",
+                vim.log.levels.ERROR
+            )
+        end
+    end))
 end
 
 function M.BufferTabline()
-    vim.api.nvim_set_hl(0, "TablineBuffer", { link = "Normal" })
-    local s = ''
+    local current = vim.api.nvim_get_current_buf()
+    local parts = {}
+
     for _, buf in ipairs(vim.api.nvim_list_bufs()) do
-        if vim.api.nvim_buf_is_loaded(buf) and vim.fn.buflisted(buf) == 1 then
-            local name = vim.fn.fnamemodify(vim.fn.bufname(buf), ":t")
-            if buf == vim.api.nvim_get_current_buf() then
-                s = s .. '%#TablineBuffer#[' .. name .. '] '
-            else
-                s = s .. '%#TablineBuffer# ' .. name .. '  '
+        if vim.bo[buf].buflisted then
+            local name = vim.fn.fnamemodify(
+                vim.api.nvim_buf_get_name(buf), ":t"
+            )
+
+            if name == "" then
+                name = "[No Name]"
             end
+
+            name = name:gsub("%%", "%%%%")
+
+            if vim.bo[buf].modified then
+                name = name .. " ●"
+            end
+
+            local hl = buf == current
+                and "%#TabLineSel#" or "%#TabLine#"
+
+            parts[#parts + 1] = hl .. " " .. name .. " "
         end
     end
-    return s
+
+    return table.concat(parts) .. "%#TabLineFill#"
 end
 
 function M.MyStatusLine()
