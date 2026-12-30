@@ -1,38 +1,38 @@
 -- SET =========================================================================
-local o = vim.opt
-o.cursorline = true
-o.guicursor = ''
-o.number = true
-o.relativenumber = true
-o.scrolloff = 8
-o.signcolumn = 'yes'
-o.termguicolors = true
-o.winborder = 'rounded'
-o.showmode = false
+vim.o.cursorline = true
+vim.o.guicursor = ''
+vim.o.number = true
+vim.o.relativenumber = true
+vim.o.scrolloff = 8
+vim.o.signcolumn = 'yes'
+vim.o.termguicolors = true
+vim.o.winborder = 'rounded'
+vim.o.showmode = false
 
-o.expandtab = true
-o.shiftwidth = 4
-o.smartindent = true
-o.softtabstop = 4
-o.tabstop = 4
-o.wrap = false
+vim.o.expandtab = true
+vim.o.shiftwidth = 4
+vim.o.smartindent = true
+vim.o.softtabstop = 4
+vim.o.tabstop = 4
+vim.o.wrap = false
 
-o.clipboard = 'unnamedplus'
-o.swapfile = false
-o.undodir = os.getenv('HOME') .. '/.vim/undodir//'
-o.undofile = true
+vim.o.clipboard = 'unnamedplus'
+vim.o.swapfile = false
+vim.o.undodir = os.getenv('HOME') .. '/.vim/undodir//'
+vim.o.undofile = true
 
-o.ignorecase = true
-o.smartcase = true
+vim.o.ignorecase = true
+vim.o.smartcase = true
 
-o.completeopt = { 'fuzzy', 'menu', 'menuone', 'noinsert', 'popup' }
+vim.o.completeopt = { 'fuzzy', 'menu', 'menuone', 'noinsert', 'popup' }
 
-o.showtabline = 2
-o.statusline = [[%!v:lua.require('stuff').MyStatusLine()]]
-o.tabline = [[%!v:lua.require('stuff').BufferTabline()]]
+vim.o.showtabline = 2
+vim.o.statusline = [[%!v:lua.require('stuff').MyStatusLine()]]
+vim.o.tabline = [[%!v:lua.require('stuff').BufferTabline()]]
 
 -- LSP =========================================================================
-vim.lsp.enable({ 'bashls', 'cssls', 'gopls', 'harper_ls', 'html', 'jdtls', 'lua_ls', 'pylsp', 'rust_analyzer', 'tinymist',
+vim.lsp.enable({ 'bashls', 'blood', 'cssls', 'gopls', 'harper_ls', 'html', 'jdtls', 'lua_ls', 'pylsp', 'rust_analyzer',
+    'tinymist',
     'tombi', 'ts_ls' })
 
 vim.api.nvim_create_autocmd('LspAttach', {
@@ -83,10 +83,35 @@ vim.pack.add({
     { src = 'https://github.com/nvim-mini/mini.pick' },
     { src = 'https://github.com/nvim-treesitter/nvim-treesitter', version = 'main' },
     { src = 'https://github.com/rose-pine/neovim',                name = 'rose-pine' },
+    { src = 'https://github.com/anomalyco/blood' },
 })
 
 require('mini.pick').setup()
 vim.cmd.colorscheme('rose-pine')
+
+-- BLOOD =======================================================================
+vim.opt.rtp:append(vim.fn.stdpath('data') .. '/site/pack/core/opt/blood/editors/nvim')
+vim.cmd('runtime! ftdetect/blood.lua')
+
+vim.api.nvim_create_autocmd('User', {
+    pattern = 'TSUpdate',
+    callback = function()
+        require('nvim-treesitter.parsers').blood = {
+            tier = 3,
+            install_info = {
+                url = 'https://github.com/anomalyco/tree-sitter-blood',
+                revision = 'main',
+            },
+        }
+    end,
+})
+
+vim.api.nvim_create_autocmd('FileType', {
+    pattern = 'blood',
+    callback = function(args)
+        vim.treesitter.start(args.buf)
+    end,
+})
 
 -- KEYMAPS =====================================================================
 vim.g.mapleader = ' '
