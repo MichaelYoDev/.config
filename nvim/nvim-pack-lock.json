@@ -5,7 +5,7 @@
       "src": "https://github.com/f-person/auto-dark-mode.nvim"
     },
     "blood": {
-      "rev": "c816a996a088017dea12f3ccbfe1c4534d9037bd",
+      "rev": "c0fea6666a464cf9c1092e75efa5cd1d2ed9a2d3",
       "src": "https://github.com/anomalyco/blood"
     },
     "live-preview.nvim": {
@@ -17,7 +17,7 @@
       "src": "https://github.com/nvim-mini/mini.pick"
     },
     "nvim-treesitter": {
-      "rev": "799ee3486d9d11f809252d3674a621964c91d9c1",
+      "rev": "cd617932b93b88306d0e54dfd74b1b79e94ab17a",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
       "version": "'main'"
     },

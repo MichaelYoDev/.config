@@ -1,16 +1,8 @@
-vim.opt_local.linebreak = true
-vim.opt_local.spell = true
-vim.opt_local.spelllang = "en_us"
-vim.opt_local.wrap = true
-vim.opt_local.wrapmargin = 0
+require("prose").setup()
 
-local stuff = require('stuff')
-vim.keymap.set('n', '<leader>mp', function()
-    local input = vim.api.nvim_buf_get_name(0)
-    stuff.markdown2pdf(input)
-end)
-
-
-vim.keymap.set({ "n", "x", "v" }, "j", "gj")
-vim.keymap.set({ "n", "x", "v" }, "k", "gk")
+vim.keymap.set("n", "<leader>mp", "<CMD>Markdown2PDF<CR>", {
+    buf = 0,
+    desc = "Export Markdown to PDF",
+})
+vim.b.undo_ftplugin = vim.b.undo_ftplugin .. " | silent! execute 'nunmap <buffer> <leader>mp'"
 

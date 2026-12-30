@@ -1,4 +1,5 @@
 local M = {}
+local list_buf
 
 function M.list()
     local plugins = vim.pack.get()
@@ -17,16 +18,17 @@ function M.list()
         table.insert(lines, '')
     end
 
-    vim.cmd('enew')
-    vim.bo.buftype = 'nofile'
-    vim.bo.bufhidden = 'wipe'
-    vim.api.nvim_buf_set_lines(0, 0, -1, false, lines)
-    vim.bo.modifiable = false
-    vim.api.nvim_buf_set_name(0, 'pluginStash')
-end
+    if not list_buf or not vim.api.nvim_buf_is_valid(list_buf) then
+        list_buf = vim.api.nvim_create_buf(false, true)
+        vim.bo[list_buf].bufhidden = 'wipe'
+        vim.api.nvim_buf_set_name(list_buf, 'pluginStash')
+    end
 
-function M.update_all()
-    vim.pack.update()
+    vim.bo[list_buf].modifiable = true
+    vim.api.nvim_buf_set_lines(list_buf, 0, -1, false, lines)
+    vim.bo[list_buf].modified = false
+    vim.bo[list_buf].modifiable = false
+    vim.cmd.buffer({ args = { tostring(list_buf) }, mods = { hide = true } })
 end
 
 function M.delete()
