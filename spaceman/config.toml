@@ -5,15 +5,25 @@ version = 1
 mouse_follows_focus = "window"
 single_window_max_width = 1920
 single_window_max_height = 1200
-layout = "columns"
 trackpad_swipe = false
+layout = "columns"
+
+# [settings.gaps]
+# inner = 6
+# bottom = 5
+# left = 5
+# right = 5
+# top = 5
 
 [settings.gaps]
 inner = 6
-top = 5
 bottom = 5
 left = 5
 right = 5
+top = 39
+
+[settings.displays."Built-in Retina Display".gaps]
+top = 5
 
 [shortcuts.bindings]
 "alt+shift+r" = "retile"
@@ -23,7 +33,7 @@ right = 5
 
 [labs]
 activity = true
-focus_follows_mouse = true
+command_tab = true
 
 [[rules]]
 bundle_id = "com.apple.finder"

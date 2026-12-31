@@ -7,6 +7,8 @@ local icons = {
         gear = "􀍟",
         cpu = "􀫥",
         clipboard = "􀉄",
+        coffee = "􀸙",
+        focus = "􀆺",
 
         switch = {
             on = "􁏮",

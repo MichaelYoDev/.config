@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key>
+    <string>SketchyBarAgenda</string>
+    <key>CFBundleIdentifier</key>
+    <string>local.sketchybar.agenda</string>
+    <key>CFBundleName</key>
+    <string>SketchyBar Agenda</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSCalendarsFullAccessUsageDescription</key>
+    <string>SketchyBar Agenda reads today's events when you open the calendar popup.</string>
+    <key>NSCalendarsUsageDescription</key>
+    <string>SketchyBar Agenda reads today's events when you open the calendar popup.</string>
+</dict>
+</plist>
