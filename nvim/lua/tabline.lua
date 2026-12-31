@@ -7,9 +7,7 @@ function M.BufferTabline()
     for _, buf in ipairs(vim.api.nvim_list_bufs()) do
         local options = vim.bo[buf]
         if options.buflisted and (buf == current or options.filetype ~= "directory") then
-            local name = vim.fn.fnamemodify(
-                vim.api.nvim_buf_get_name(buf), ":t"
-            )
+            local name = vim.fn.fnamemodify(vim.api.nvim_buf_get_name(buf), ":t")
 
             if name == "" then
                 name = "[No Name]"

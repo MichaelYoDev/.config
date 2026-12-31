@@ -5,7 +5,7 @@
       "src": "https://github.com/f-person/auto-dark-mode.nvim"
     },
     "blood": {
-      "rev": "c0fea6666a464cf9c1092e75efa5cd1d2ed9a2d3",
+      "rev": "11cbb8b82ef98a7dc979569a69a855d89888ea32",
       "src": "https://github.com/anomalyco/blood"
     },
     "live-preview.nvim": {

@@ -126,7 +126,7 @@ vim.pack.add({
     { src = 'https://github.com/anomalyco/blood' },
 })
 
-require ('auto-dark-mode').setup()
+require('auto-dark-mode').setup()
 require('mini.pick').setup()
 vim.cmd.colorscheme('rose-pine')
 
