@@ -103,6 +103,12 @@ watcher:subscribe("theme_change", function()
         bracket:set({ background = { border_color = colors.bg2 } })
     end
 end)
-sbar.delay(0, function()
-    sbar.exec([[exec /usr/bin/python3 "$CONFIG_DIR/helpers/spaceman_watch.py"]])
-end)
+
+local function start_listener()
+    sbar.exec([[exec /usr/bin/python3 "$CONFIG_DIR/helpers/spaceman_watch.py"]], function(_, status)
+        io.stderr:write("Spaceman workspace listener exited (" .. tostring(status) .. "). Restarting.\n")
+        sbar.delay(1, start_listener)
+    end)
+end
+
+sbar.delay(0, start_listener)

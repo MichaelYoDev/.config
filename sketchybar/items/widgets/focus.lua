@@ -15,7 +15,7 @@ local header = sbar.add("item", "focus.picker.header", {
 })
 
 local focus_settings = [[/usr/bin/open 'x-apple.systempreferences:com.apple.Focus-Settings.extension']]
-local accessibility_settings = [[/usr/bin/open 'x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility']]
+local run_shortcut = [[ | /usr/bin/shortcuts run 'SketchyBar Set Focus' --input-path - --output-path - --output-type public.plain-text 2>/dev/null]]
 local focus_state = [[jq -nc \
     --slurpfile assertions "$HOME/Library/DoNotDisturb/DB/Assertions.json" \
     --slurpfile modes "$HOME/Library/DoNotDisturb/DB/ModeConfigurations.json" '
@@ -51,30 +51,22 @@ local function quote(value)
     return "'" .. value:gsub("'", "'\\''") .. "'"
 end
 
-local focus_command = [[
-    result=$(/usr/bin/mktemp -t sketchybar-focus) || exit 1
-    trap '/bin/rm -f "$result"' EXIT
-    /usr/bin/open -g -n -W -a "$CONFIG_DIR/helpers/bin/SketchyBarFocus.app" --stdout "$result" --args
-]]
-
 local function select_mode(option)
     if selecting then return end
-    selecting = true
     item:set({ popup = { drawing = false } })
-    local arguments = { quote(option.id == "" and "--off" or option.name) }
-    if option.id == "" then
-        for _, mode in ipairs(modes) do arguments[#arguments + 1] = quote(mode.name) end
-    end
-    local command = focus_command:gsub("%s+$", "") .. " " .. table.concat(arguments, " ") .. [[ && /bin/cat "$result"]]
+    if option.id == active then return end
+
+    selecting = true
+    local request = option.id == "" and "off:" .. active or "on:" .. option.id
+    local command = "printf '%s' " .. quote(request) .. run_shortcut
     sbar.exec(command, function(result)
         selecting = false
         local message = result:match("[^\r\n]+")
         if message ~= "OK" then
-            header:set({
-                label = { string = message or "Could not change Focus" },
-                click_script = message == "Allow Accessibility in Settings" and accessibility_settings or "",
-            })
+            header:set({ label = { string = message or "Check SketchyBar Set Focus" } })
             item:set({ popup = { drawing = true } })
+        else
+            sbar.delay(0.5, refresh)
         end
         refresh()
     end)
@@ -122,7 +114,7 @@ item:subscribe("mouse.clicked", function(env)
     end
     local show = item:query().popup.drawing == "off"
     if show then
-        header:set({ label = { string = #rows > 0 and "Focus modes" or "Focus modes unavailable" }, click_script = "" })
+        header:set({ label = { string = #rows > 0 and "Focus modes" or "Focus modes unavailable" } })
         refresh()
     end
     item:set({ popup = { drawing = show } })

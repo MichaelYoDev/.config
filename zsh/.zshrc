@@ -32,7 +32,7 @@ bindkey '^[[B' history-substring-search-down
 alias vi="nvim"
 alias ls="ls -ACGp" # all files, columns, colors, "/" after directory
 alias compress="caesiumclt --exif --keep-dates -o compressed/ -q 80 ."
-alias micro='zsh "$HOME/m1ch43ly0.dev/scripts/micro.zsh"'
+alias micro='zsh "$HOME/pseudonymous-blog/scripts/micro.zsh"'
 alias deploy="~/.config/scripts/term/deploy.sh"
 alias exif="~/.config/scripts/term/add-film-metadata.sh"
 alias epub2kindle="~/.config/scripts/term/epub2kindle.sh"

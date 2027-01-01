@@ -10,6 +10,20 @@ import time
 SPACEMAN = "/Applications/Spaceman.app/Contents/MacOS/spaceman"
 
 
+def workspace_snapshot(line):
+    try:
+        workspaces = json.loads(line)["workspaces"]
+        if not isinstance(workspaces, list):
+            return None
+        return ",".join(
+            f'{space["id"]}:{space["display"]}:{int(space["visible"])}'
+            for space in workspaces
+            if space.get("display")
+        )
+    except (AttributeError, KeyError, TypeError, ValueError):
+        return None
+
+
 def snapshots(config_pid):
     with subprocess.Popen(
         [SPACEMAN, "ctl", "subscribe"],
@@ -26,18 +40,19 @@ def snapshots(config_pid):
                     break
                 *lines, pending = (pending + chunk).split(b"\n")
                 for line in lines:
-                    workspaces = json.loads(line)["workspaces"]
-                    yield ",".join(
-                        f'{space["id"]}:{space["display"]}:{int(space["visible"])}'
-                        for space in workspaces
-                        if space.get("display")
-                    )
+                    state = workspace_snapshot(line)
+                    if state is not None:
+                        yield state
         finally:
             stream.terminate()
 
 
 def publish(state):
-    subprocess.run(["sketchybar", "--trigger", "spaceman_workspaces", f"WORKSPACES={state}"])
+    subprocess.run(
+        ["sketchybar", "--trigger", "spaceman_workspaces", f"WORKSPACES={state}"],
+        check=True,
+        timeout=2,
+    )
 
 
 def main():
