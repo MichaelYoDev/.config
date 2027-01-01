@@ -5,7 +5,7 @@ local settings = require("settings")
 -- Padding item required because of bracket
 sbar.add("item", { width = 5 })
 
-local apple = sbar.add("item", {
+local apple = sbar.add("item", "apple_menu", {
 	icon = {
 		font = { size = 16.0 },
 		string = icons.apple,
@@ -21,7 +21,7 @@ local apple = sbar.add("item", {
 	},
 	padding_left = 1,
 	padding_right = 1,
-	click_script = "$CONFIG_DIR/helpers/menus/bin/menus -s 0",
+	click_script = [[/usr/bin/open -g -n -a "$CONFIG_DIR/helpers/menus/bin/SketchyBarAppleMenu.app" --args -s 0]],
 })
 
 -- Double border for apple using a single item bracket

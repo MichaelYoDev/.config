@@ -7,6 +7,7 @@ local front_app = sbar.add("item", "front_app", {
     display = "active",
     icon = { drawing = false },
     label = {
+        drawing = false,
         font = {
             style = settings.font.style_map["Black"],
             size = 14.0,

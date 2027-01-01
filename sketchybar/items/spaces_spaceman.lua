@@ -1,7 +1,8 @@
 local colors = require("colors")
 local sbar = require("sketchybar")
 
-sbar.add("event", "spaceman_workspaces")
+local workspace_event = "spaceman_workspace_change"
+sbar.add("event", workspace_event, "anomaly.spaceman.workspace-changed")
 local watcher = sbar.add("item", "spaceman_watcher", {
     drawing = false,
     updates = true,
@@ -9,7 +10,8 @@ local watcher = sbar.add("item", "spaceman_watcher", {
 
 local dots, brackets = {}, {}
 local layout = ""
-local snapshot = ""
+local revision = 0
+local front_app_pending = true
 
 local function appearance(active)
     return {
@@ -18,7 +20,7 @@ local function appearance(active)
     }
 end
 
-local function rebuild(groups)
+local function rebuild(groups, counts)
     if next(dots) then
         sbar.remove("/space\\..*/")
     end
@@ -30,17 +32,21 @@ local function rebuild(groups)
         local names = {}
         for i, workspace in ipairs(workspaces) do
             local name = "space." .. workspace.id
+            if counts[workspace.id] > 1 then
+                name = name .. "." .. display
+            end
             local style = appearance(workspace.visible)
             style.position = "left"
             style.display = display
             style.drawing = drawing
+            style.click_script = "/Applications/Spaceman.app/Contents/MacOS/spaceman ctl switch-target " .. workspace.id
             style.background.drawing = true
             style.background.corner_radius = 15
             style.background.height = 12
             style.background.padding_left = i == 1 and 7 or 2
             style.background.padding_right = i == #workspaces and 7 or 2
 
-            dots[workspace.id] = { item = sbar.add("item", name, style), active = workspace.visible }
+            dots[workspace.key] = { item = sbar.add("item", name, style), active = workspace.visible }
             names[#names + 1] = name
             moves[#moves + 1] = "--move " .. name .. " before front_app"
         end
@@ -52,49 +58,78 @@ local function rebuild(groups)
         })
     end
 
-    -- Keep the workspace group before the front app, even when it appears after startup.
+    -- Reveal the app name in the same batch that positions the dots on startup.
+    if front_app_pending then
+        moves[#moves + 1] = "--set front_app label.drawing=on"
+        front_app_pending = false
+    end
     if #moves > 0 then
         sbar.exec("sketchybar " .. table.concat(moves, " "))
     end
 end
 
-local function update()
-    local displays, groups, assignments, visible = {}, {}, {}, {}
+local function update(workspaces)
+    local displays, groups, assignments, visible, counts = {}, {}, {}, {}, {}
     for _, display in ipairs(sbar.query("displays")) do
         displays[display.UUID:lower()] = display["arrangement-id"]
     end
-    for id, uuid, selected in snapshot:gmatch("([0-9A-Z]+):([%w%-]+):([01])") do
-        local display = displays[uuid:lower()]
-        if display then
-            visible[id] = selected == "1"
+    for _, workspace in ipairs(workspaces) do
+        local display = type(workspace.display) == "string" and displays[workspace.display:lower()]
+        local id = workspace.id
+        if display and type(id) == "string" and id:match("^[0-9A-Z]+$") then
+            local key = display .. ":" .. id
+            visible[key] = workspace.visible == true
+            counts[id] = (counts[id] or 0) + 1
             groups[display] = groups[display] or {}
-            table.insert(groups[display], { id = id, visible = visible[id] })
-            table.insert(assignments, id .. ":" .. display)
+            table.insert(groups[display], { id = id, key = key, visible = visible[key] })
+            table.insert(assignments, key)
         end
     end
 
     local next_layout = table.concat(assignments, ",")
     if next_layout ~= layout then
-        rebuild(groups)
+        rebuild(groups, counts)
         layout = next_layout
         return
     end
 
-    for id, dot in pairs(dots) do
-        if dot.active ~= visible[id] then
-            dot.active = visible[id]
-            sbar.animate("tanh", 14, function()
+    for key, dot in pairs(dots) do
+        local active = visible[key]
+        if dot.active ~= active then
+            dot.active = active
+            sbar.animate("tanh", 13, function()
                 dot.item:set(appearance(dot.active))
             end)
         end
     end
 end
 
-watcher:subscribe("spaceman_workspaces", function(env)
-    snapshot = env.WORKSPACES or ""
-    update()
-end)
-watcher:subscribe("display_change", update)
+local function refresh()
+    revision = revision + 1
+    local request = revision
+    -- The notification covers visible workspaces. State also lists the hidden dots.
+    local function read_state(attempts_left)
+        if request ~= revision then return end
+        sbar.exec([[/Applications/Spaceman.app/Contents/MacOS/spaceman ctl state 2>/dev/null]], function(state)
+            if request ~= revision then return end
+            if type(state) == "table" and type(state.workspaces) == "table" then
+                update(state.workspaces)
+            elseif attempts_left > 1 then
+                -- Spaceman can reject control requests while a switch is in progress.
+                sbar.delay(0.12, function() read_state(attempts_left - 1) end)
+                return
+            end
+            -- The app name can stand alone when Spaceman has no layout to show.
+            if front_app_pending then
+                front_app_pending = false
+                sbar.set("front_app", { label = { drawing = true } })
+            end
+        end)
+    end
+    read_state(5)
+end
+
+watcher:subscribe({ workspace_event, "display_change", "system_woke" }, refresh)
 watcher:subscribe("theme_change", function()
     for _, dot in pairs(dots) do
         dot.item:set(appearance(dot.active))
@@ -104,11 +139,4 @@ watcher:subscribe("theme_change", function()
     end
 end)
 
-local function start_listener()
-    sbar.exec([[exec /usr/bin/python3 "$CONFIG_DIR/helpers/spaceman_watch.py"]], function(_, status)
-        io.stderr:write("Spaceman workspace listener exited (" .. tostring(status) .. "). Restarting.\n")
-        sbar.delay(1, start_listener)
-    end)
-end
-
-sbar.delay(0, start_listener)
+sbar.delay(0, refresh)
